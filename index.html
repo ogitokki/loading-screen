@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        }
+
+        .loading {
+            width: 70%;
+            line-height: 2.7em;
+            font-size: 1.2em;
+            font-family: 'Lora Medium', serif;
+            text-align: center;
+        }   
+
+        .loading__anim {
+            width: 35px;
+            height: 35px;
+            display: inline-block;
+            border: 5px solid #e9e8e8;
+            border-top-color:skyblue;
+            border-left-color: skyblue;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <section class="loading">
+        Please wait while we load the content...
+        <span class="loading__anim"></span>
+    </section>
+</body>
+</html>
